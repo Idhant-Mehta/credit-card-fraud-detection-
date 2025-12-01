@@ -88,7 +88,7 @@ jupyter notebook
 ```
 Then open:
 ```
-Project_10_Credit_Card_Fraud_Detection_Cybersecurity_Enhanced.ipynb
+_Credit_Card_Fraud_Detection.ipynb
 ```
 
 ---
@@ -97,9 +97,9 @@ Project_10_Credit_Card_Fraud_Detection_Cybersecurity_Enhanced.ipynb
 
 ```
 credit-card-fraud-detection-/
-├─ Project_10_Credit_Card_Fraud_Detection_Cybersecurity_Enhanced.ipynb   # Main notebook with full pipeline
-├─ README.md                                                              # This file
-└─ data/                                                                  # (local only) place creditcard.csv here
+├─ _Credit_Card_Fraud_Detection.ipynb   # Main notebook with full pipeline
+├─ README.md                            # This file
+└─ data/                                # (local only) place creditcard.csv here
 ```
 
 ---
