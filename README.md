@@ -14,9 +14,9 @@ Models explored include Logistic Regression, Random Forest, XGBoost, SVM, and KN
 
 ## 🗃️ Dataset
 
-- Source: Kaggle – Credit Card Fraud Detection Dataset 2023: https://www.kaggle.com/datasets/nelgiriyewithana/credit-card-fraud-detection-dataset-2023
+- Source: [Credit Card Fraud Detection by ULB on Kaggle](https://www.kaggle.com/datasets/mlg-ulb/creditcardfraud)
 - Records: ~284,807 transactions
-- Features: 31 (`Time`, `Amount`, `V1–V28`, `Class`)
+- Inputs: 30 columns (`Time`, `Amount`, and `V1` through `V28`)
 - Target: `Class` (0 = Legitimate, 1 = Fraudulent)
 
 Note: Download the dataset manually and place `creditcard.csv` inside a local `data/` folder (not committed to the repo).
@@ -63,14 +63,12 @@ cd credit-card-fraud-detection-
 ### 2) Create a virtual environment (recommended)
 ```bash
 python -m venv .venv
-# Windows
-.venv\Scripts\activate
-# macOS/Linux
-source .venv/bin/activate
+source .venv/bin/activate  # macOS or Linux
+# In Windows PowerShell, use .\.venv\Scripts\Activate.ps1 instead
 ```
 
 ### 3) Install dependencies
-If you don’t have a `requirements.txt`, install the core packages:
+Install the notebook dependencies in the active environment.
 ```bash
 pip install jupyter pandas numpy scikit-learn imbalanced-learn xgboost matplotlib seaborn
 ```
@@ -86,10 +84,7 @@ Open Jupyter and run the cells in order:
 ```bash
 jupyter notebook
 ```
-Then open:
-```
-_Credit_Card_Fraud_Detection.ipynb
-```
+Open [the fraud detection notebook](_Credit_Card_Fraud_Detection.ipynb) from the repository root. Set the input path in the data-loading cell to `data/creditcard.csv` for this layout. Before training, check that the table contains `Time`, `Amount` and `Class`.
 
 ---
 
